@@ -38,6 +38,10 @@ In our project, features that convert RGB to HSV and triples that represent inte
 
 Train a binary classification model by inputting the generated feature vectors into a SVM model.
 
+# Overall structure
+
+![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/e571db89-4369-4df3-866f-e54abdaa6916)
+
 # Plan
 
 ![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/d2005d78-6102-4cd2-83eb-f89bfca45a2d)
