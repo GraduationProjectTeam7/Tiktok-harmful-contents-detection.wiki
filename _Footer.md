@@ -11,8 +11,7 @@ Recently, as the number of tiktok users increases, stimulating content is increa
 # Used technology in project
 * HOG(Histogram of Oriented Gradients)
 
-![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/4525830d-97b3-486d-a9c1-633a98877978)
-![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/03318e79-ba4f-46de-bd60-af4f3c9b7e63)
+![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/4525830d-97b3-486d-a9c1-633a98877978)![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/03318e79-ba4f-46de-bd60-af4f3c9b7e63)
 
 HOG is a feature extraction algorithm used in the field of computer vision. It is used to simplify images and express features by extracting edge (boundary) and direction information from an image and discarding irrelevant information. HOG extracts features by focusing on the direction of the pixel area instead of the pixel values of the image, so it can express the shape and structure of an object well.
 
@@ -23,6 +22,7 @@ HOG is a feature extraction algorithm used in the field of computer vision. It i
 It takes an RGB image as input and converts it to an HSV image using OpenCV. In HSV images, H stands for Hue, S stands for Saturation, and V stands for Value.
 
 * HOI(Human Object Interaction)
+
 ![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/c3d7b41a-6dcc-42fc-87cf-72353ef6e916)
 
 Unlike conventional object detection, HOI detection detects human-object interaction. On the left, object detection simply finds objects or people and classifies them, while on the right, HOI detection adds a process of localizing and classifying objects and people and then finding interactions between them, that is, interaction associations. 
