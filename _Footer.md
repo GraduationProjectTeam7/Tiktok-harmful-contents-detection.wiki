@@ -41,3 +41,6 @@ Train a binary classification model by inputting the generated feature vectors i
 # Plan
 
 ![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/da887c26-8fe7-493a-ac63-b0c98ecf00f5)
+
+# Members
+
