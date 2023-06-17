@@ -49,4 +49,4 @@ Train a binary classification model by inputting the generated feature vectors i
 |Park Minseo|202035520|@|
 |Kim Rina|202135720|@|
 |Kim Yerim|202135740|@|
-|Baek Chaeyoon|202135779|@tia510@gachon.ac.kr|
+|Baek Chaeyoon|202135779|tia510@gachon.ac.kr|
