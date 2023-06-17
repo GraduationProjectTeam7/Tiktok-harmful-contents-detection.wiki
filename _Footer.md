@@ -11,8 +11,8 @@ Recently, as the number of tiktok users increases, stimulating content is increa
 # Used technology in project
 * HOG(Histogram of Oriented Gradients)
 
-![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/532fd139-13ed-46de-90ef-0e57a4a2436e)
-![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/7cc3c1e5-5a16-44eb-97ae-387a18fc2a54)
+![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/4525830d-97b3-486d-a9c1-633a98877978)
+![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/03318e79-ba4f-46de-bd60-af4f3c9b7e63)
 
 HOG is a feature extraction algorithm used in the field of computer vision. It is used to simplify images and express features by extracting edge (boundary) and direction information from an image and discarding irrelevant information. HOG extracts features by focusing on the direction of the pixel area instead of the pixel values of the image, so it can express the shape and structure of an object well.
 
