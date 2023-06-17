@@ -40,7 +40,7 @@ Train a binary classification model by inputting the generated feature vectors i
 
 # Plan
 
-![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/da887c26-8fe7-493a-ac63-b0c98ecf00f5)
+![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/d2005d78-6102-4cd2-83eb-f89bfca45a2d)
 
 # Members
 | 이름 |   학번   |  e-mail  |
