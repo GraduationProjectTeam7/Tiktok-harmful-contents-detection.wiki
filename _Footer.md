@@ -43,4 +43,10 @@ Train a binary classification model by inputting the generated feature vectors i
 ![image](https://github.com/GraduationProjectTeam7/Tiktok-harmful-contents-detection/assets/130433286/da887c26-8fe7-493a-ac63-b0c98ecf00f5)
 
 # Members
-
+| 이름 |   학번   |  e-mail  |
+|------|---|---|
+|Kim Yuheun|202035511|shelly7610@naver.com|
+|Park Minseo|202035520|@|
+|Kim Rina|202135720|@|
+|Kim Yerim|202135740|@|
+|Baek Chaeyoon|202135779|@|
