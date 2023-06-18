@@ -51,6 +51,6 @@ Train a binary classification model by inputting the generated feature vectors i
 |------|---|---|
 |Kim Yuheun|202035511|shelly7610@naver.com|
 |Park Minseo|202035520|m950312@gachon.ac.kr|
-|Kim Rina|202135720|@|
+|Kim Rina|202135720|krn2363@gachon.ac.kr|
 |Kim Yerim|202135740|yeye0923@gachon.ac.kr|
 |Baek Chaeyoon|202135779|tia510@gachon.ac.kr|
