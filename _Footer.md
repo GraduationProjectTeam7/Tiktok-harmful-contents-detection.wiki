@@ -50,7 +50,7 @@ Train a binary classification model by inputting the generated feature vectors i
 | 이름 |   학번   |  e-mail  |
 |------|---|---|
 |Kim Yuheun|202035511|shelly7610@naver.com|
-|Park Minseo|202035520|@|yeye0923@gachon.ac.kr
+|Park Minseo|202035520|@|
 |Kim Rina|202135720|@|
-|Kim Yerim|202135740|@|
+|Kim Yerim|202135740|yeye0923@gachon.ac.kr|
 |Baek Chaeyoon|202135779|tia510@gachon.ac.kr|
